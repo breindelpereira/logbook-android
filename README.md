@@ -3,11 +3,10 @@
 A fast, flexible Material 3 Android app to log **any** structured or freeform data. Built with Flutter 3.50 and zero third-party runtime plugins.
 
 ## Download & Install
-1. Open the [Releases](../../releases/latest) page on your Android device.
-2. Download `app-release.apk` (Android 7.0+ / API 24–36).
-3. Tap the downloaded APK and allow installing from your browser/Files app if prompted.
+1. Tap **[Download `app-release.apk`](https://github.com/breindelpereira/logbook-android/raw/apk/app-release.apk)** on your Android device (Android 7.0+ / API 24–36).
+2. Open the downloaded APK and allow installing from your browser/Files app if prompted.
 
-*(Note: This release is signed with the Android debug keystore for direct sideloading.)*
+*(Or view the [Releases](../../releases/latest) page. This build is signed with the Android debug keystore for direct sideloading.)*
 
 ## Features
 - **3-Tab Material 3 UI**: **Log** (date-grouped timeline + inline quick capture), **Table** (sortable spreadsheet adapting to each logger), and **Insights** (stats, streaks, trend chart, and 12-week heatmap).
